@@ -8,10 +8,10 @@
     "ru": "Запись"
   },
   "description": {
-    "tr": "Yüz yüze, görüntülü ya da telefonla ön görüşme talebi (demo).",
-    "en": "First talk request in person, by video or by phone (demo).",
+    "tr": "Yüz yüze, görüntülü ya da telefonla ön görüşme talebi.",
+    "en": "First talk request in person, by video or by phone.",
     "ar": "طلب لقاء أول حضوريًا أو بالفيديو أو بالهاتف (تجريبي).",
-    "de": "Anfrage für ein Vorgespräch persönlich, per Video oder Telefon (Demo).",
+    "de": "Anfrage für ein Vorgespräch persönlich, per Video oder Telefon.",
     "ru": "Запрос на предварительную встречу лично, по видеосвязи или по телефону (демо)."
   },
   "keyword": {
